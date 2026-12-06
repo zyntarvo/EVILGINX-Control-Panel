@@ -17,7 +17,8 @@
   ZYNSLAVE runs a <b>real Chromium browser</b> on the server and streams it to the target.<br>
   The site never knows it's being proxied — because it isn't. It's a real browser.<br>
   No reverse proxy fingerprints. No DNS tricks. No phishlet maintenance.<br>
-  <b>Any site works out of the box.</b>
+  <b>Any site works out of the box.</b><br><br>
+  👉 <a href="https://zynslave.com"><b>https://zynslave.com</b></a>
 </p>
 
 <table align="center">
