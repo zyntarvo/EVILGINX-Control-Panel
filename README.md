@@ -37,7 +37,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=6gMHcqQF28A">
-    <img src="https://img.youtube.com/vi/6gMHcqQF28A/maxresdefault.jpg" alt="Watch ZYNSLAVE Demo" width="720">
+    <img src="docs/zynslave-video-preview.jpg" alt="Watch ZYNSLAVE Demo" width="720">
   </a>
 </p>
 
