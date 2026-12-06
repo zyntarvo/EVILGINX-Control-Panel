@@ -1,3 +1,71 @@
+<br>
+
+<p align="center">
+  <a href="https://zynslave.com">
+    <img src="docs/zynslave-landing.png" alt="ZYNSLAVE — Next-gen session hijacking platform" width="900">
+  </a>
+</p>
+
+<h1 align="center">🔥 Tired of Evilginx? Meet ZYNSLAVE.</h1>
+
+<p align="center">
+  <b>No phishlets. No YAML. No bot detection.<br>
+  Just paste a URL, share a link, and get sessions with cookies.</b>
+</p>
+
+<p align="center" style="font-size:18px">
+  ZYNSLAVE runs a <b>real Chromium browser</b> on the server and streams it to the target.<br>
+  The site never knows it's being proxied — because it isn't. It's a real browser.<br>
+  No reverse proxy fingerprints. No DNS tricks. No phishlet maintenance.<br>
+  <b>Any site works out of the box.</b>
+</p>
+
+<table align="center">
+<tr>
+<td align="center"><b>🚫 Evilginx</b></td>
+<td align="center"><b>✅ ZYNSLAVE</b></td>
+</tr>
+<tr><td>Write YAML phishlets for every site</td><td>Paste any URL — done</td></tr>
+<tr><td>Bot detection blocks your proxy</td><td>Real browser — undetectable</td></tr>
+<tr><td>DNS config, certs, subdomains</td><td>One-click Cloudflare domains</td></tr>
+<tr><td>Tokens break when site updates JS</td><td>Always works — it's a real browser</td></tr>
+<tr><td>CLI only or basic panel</td><td>Full dashboard: sessions, domains, proxies, webhooks, Telegram alerts</td></tr>
+</table>
+
+<br>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=6gMHcqQF28A">
+    <img src="https://img.youtube.com/vi/6gMHcqQF28A/maxresdefault.jpg" alt="Watch ZYNSLAVE Demo" width="720">
+  </a>
+</p>
+
+<p align="center">
+  <b>▶ Watch the demo — click the image above</b>
+</p>
+
+<p align="center">
+  <a href="https://zynslave.com"><img src="https://img.shields.io/badge/🌐_ZYNSLAVE-Visit_Website-efb443?style=for-the-badge&labelColor=1b1c1e" alt="Visit ZYNSLAVE"></a>
+  &nbsp;
+  <a href="https://www.youtube.com/@zyntarvo"><img src="https://img.shields.io/badge/YouTube-@zyntarvo-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+  &nbsp;
+  <a href="https://t.me/zyntarvo"><img src="https://img.shields.io/badge/Telegram-@zyntarvo-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"></a>
+</p>
+
+<br>
+
+---
+
+<br>
+
+<h2 align="center">👇 Still want to use Evilginx the hard way? Here you go.</h2>
+
+<p align="center"><i>The original Evilginx Control Panel + Auto Installer lives below.<br>But seriously — try ZYNSLAVE first. You'll never go back.</i></p>
+
+<br>
+
+---
+
 <p align="center">
   <img src="docs/logo.png" alt="ZynTarvo lynx" width="280">
 </p>
