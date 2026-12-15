@@ -1,12 +1,12 @@
 <br>
 
 <p align="center">
-  <a href="https://zynslave.com">
-    <img src="docs/zynslave-landing.png" alt="ZYNSLAVE — Next-gen session hijacking platform" width="900">
+  <a href="https://notevilginx.com">
+    <img src="docs/notevilginx-landing.png" alt="NotEvilgnix — Next-gen session hijacking platform" width="900">
   </a>
 </p>
 
-<h1 align="center">🔥 Tired of Evilginx? Meet ZYNSLAVE.</h1>
+<h1 align="center">🔥 Tired of Evilginx? Meet NotEvilgnix.</h1>
 
 <p align="center">
   <b>No phishlets. No YAML. No bot detection.<br>
@@ -14,17 +14,17 @@
 </p>
 
 <p align="center" style="font-size:18px">
-  ZYNSLAVE runs a <b>real Chromium browser</b> on the server and streams it to the target.<br>
+  NotEvilgnix runs a <b>real Chromium browser</b> on the server and streams it to the target.<br>
   The site never knows it's being proxied — because it isn't. It's a real browser.<br>
   No reverse proxy fingerprints. No DNS tricks. No phishlet maintenance.<br>
   <b>Any site works out of the box.</b><br><br>
-  👉 <a href="https://zynslave.com"><b>https://zynslave.com</b></a>
+  👉 <a href="https://notevilginx.com"><b>https://notevilginx.com</b></a>
 </p>
 
 <table align="center">
 <tr>
 <td align="center"><b>🚫 Evilginx</b></td>
-<td align="center"><b>✅ ZYNSLAVE</b></td>
+<td align="center"><b>✅ NotEvilgnix</b></td>
 </tr>
 <tr><td>Write YAML phishlets for every site</td><td>Paste any URL — done</td></tr>
 <tr><td>Bot detection blocks your proxy</td><td>Real browser — undetectable</td></tr>
@@ -37,7 +37,7 @@
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=6gMHcqQF28A">
-    <img src="docs/zynslave-video-preview.jpg" alt="Watch ZYNSLAVE Demo" width="720">
+    <img src="docs/notevilginx-video-preview.jpg" alt="Watch NotEvilgnix Demo" width="720">
   </a>
 </p>
 
@@ -46,7 +46,7 @@
 </p>
 
 <p align="center">
-  <a href="https://zynslave.com"><img src="https://img.shields.io/badge/🌐_ZYNSLAVE-Visit_Website-efb443?style=for-the-badge&labelColor=1b1c1e" alt="Visit ZYNSLAVE"></a>
+  <a href="https://notevilginx.com"><img src="https://img.shields.io/badge/🌐_NotEvilgnix-Visit_Website-efb443?style=for-the-badge&labelColor=1b1c1e" alt="Visit NotEvilgnix"></a>
   &nbsp;
   <a href="https://www.youtube.com/@zyntarvo"><img src="https://img.shields.io/badge/YouTube-@zyntarvo-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
   &nbsp;
@@ -61,7 +61,7 @@
 
 <h2 align="center">👇 Still want to use Evilginx the hard way? Here you go.</h2>
 
-<p align="center"><i>The original Evilginx Control Panel + Auto Installer lives below.<br>But seriously — try ZYNSLAVE first. You'll never go back.</i></p>
+<p align="center"><i>The original Evilginx Control Panel + Auto Installer lives below.<br>But seriously — try NotEvilgnix first. You'll never go back.</i></p>
 
 <br>
 
